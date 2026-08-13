@@ -130,8 +130,8 @@
 
 \cortext[cor1]{Corresponding author}
 
-\address[unsw]{School of Electrical Engineering and Telecommunications, University of New South Wales, Sydney, NSW 2052, Australia}
-\address[diraq]{Diraq, Sydney, NSW, Australia}
+\address[unsw]{School of Electrical Engineering and Telecommunications, University of New South Wales, Sydney, New South Wales, Australia}
+\address[diraq]{Diraq, Sydney, New South Wales, Australia}
 % \address[label2]{Author2's affiliation, address, email}
 
 \begin{abstract}
@@ -236,7 +236,7 @@ QCoDeS provides a standardized interface for implementing and using instrument d
 arbok-driver has been implemented to interface with the Quantum Machines OPX+ and OPX1000 platforms, targeting their QUA programming language~\cite{qua}. Compared to vendor-native abstraction layers such as QUAM~\cite{quam}, it integrates established instrumentation stacks via QCoDeS and supports advanced runtime features not available in those frameworks.
 Open-source stacks such as ARTIQ~\cite{kasprowicz_artiq_2020}, established in trapped-ion and atomic physics experiments, instead replace the full control stack down to the hardware, and their experiments declare timing and parameters explicitly rather than deriving them from a device configuration~\cite{ndscan}.
 
-While a future fault-tolerant quantum computer will require embedded cryogenic control hardware\cite{patra_cryo-cmos_2018, hornibrook_cryogenic_2015, xue_cmos-based_2021}, quantum measurements on processors at the scale of tens to hundreds of qubits can still be performed using room-temperature control systems across a wide range of platforms. In this regime, flexible and scalable software abstractions remain essential regardless of the underlying qubit modality. The underlying design principles of modular sequence composition and dynamic parameter exposure are applicable to any setting in which FPGA-based control hardware is used, including superconducting qubits, trapped ions, NV centers, and quantum sensing platforms.
+While a future fault-tolerant quantum computer will require purpose built control hardware\cite{patra_cryo-cmos_2018, hornibrook_cryogenic_2015, xue_cmos-based_2021}, quantum measurements on processors at the scale of tens to hundreds of qubits can still be performed using room-temperature control systems across a wide range of platforms. In this regime, flexible and scalable software abstractions remain essential regardless of the underlying qubit modality. The underlying design principles of modular sequence composition and dynamic parameter exposure are applicable to any setting in which FPGA-based control hardware is used, including superconducting qubits, trapped ions, NV centers, and quantum sensing platforms.
 
 % ================================================
 \section{Software description}
@@ -532,13 +532,16 @@ The framework is particularly well suited to the intermediate scale of tens to h
 \section*{Author contributions: CRediT}
 \noindent
 \textbf{Andreas Nickl}: Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Resources, Software, Validation, Visualization, Writing – original draft.
+\textbf{Santiago Serrano}: Conceptualization.
+\textbf{Ensar Vahapoglu}: Conceptualization.
+\textbf{Matt Flax}: Conceptualization.
 \textbf{Arne Laucht}: Funding acquisition, Supervision, Writing – review and editing.
 \textbf{Andrew S. Dzurak}: Funding acquisition, Supervision.
 \textbf{Tuomo Tanttu}: Funding acquisition, Supervision, Writing – review and editing, Validation.
 
 \section*{Acknowledgements}
 \noindent
-We thank E. Vahapoglu, S. Serrano, M. Candidio, S. Apicella, F. Dalmagioni, H. Vallabhapurapu and T. Botzem for user feedback and feature suggestions, and S. Bartee and A. Klopper for feedback on the manuscript. We also acknowledge P. Steinacker, W. Dumoulin Stuyck, and W. Gilbert for helpful discussions and explanations of previously used measurement techniques.
+We thank M. Candidio, S. Apicella, F. Dalmagioni, H. Vallabhapurapu and T. Botzem for user feedback and feature suggestions, and S. Bartee and A. Klopper for feedback on the manuscript. We also acknowledge P. Steinacker, W. Dumoulin Stuyck, and W. Gilbert for helpful discussions and explanations of previously used measurement techniques.
 
 \section*{Funding sources}
 \noindent
@@ -549,7 +552,7 @@ the Australian Research Council (Grant No. FL190100167) and the U.S. Army Resear
 \section*{Declaration of competing interest}
 \noindent 
 A.S.D. is chief executive officer and a director of Diraq Pty Ltd.
-T.T. and A.L. declare equity interest in Diraq.
+A.S.D., T.T. S.S., E.V., M.F. and A.L. declare equity interest in Diraq.
 A.N. declares no competing interests.
 
 \section*{Declaration of generative AI and AI-assisted technologies in the writing process}
